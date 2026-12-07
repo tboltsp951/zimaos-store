@@ -1,4 +1,4 @@
-name: cold-vault
+﻿name: cold-vault
 
 services:
   cold-vault:
@@ -57,7 +57,7 @@ x-casaos:
     en_US: Cold Vault
   index: /
   port_map: "8193"
-  version: "1.1.0"
+  version: "1.2.0"
   update_at: "2026-10-06"
   release_notes:
     en_US: |-
