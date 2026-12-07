@@ -15,12 +15,12 @@
   "tips": {
     "before_install": "## Cold Vault\n\nData (coin holdings, wallet locations, portfolio, AI-free server-side autosave) is stored on your ZimaOS disk at `/DATA/AppData/cold-vault/`, so it survives container rebuilds and is shared across every browser on your network.\n"
   },
-  "update_at": "2026-10-06",
+  "update_at": "2026-12-07",
   "website": "https://github.com/tboltsp951/zimaos-crypto-vault",
   "repo": "https://github.com/tboltsp951/zimaos-crypto-vault",
   "support": "https://github.com/tboltsp951/zimaos-crypto-vault/issues",
   "title": "Cold Vault",
-  "release_note": "- New Tracked coins manager in Settings: search CoinGecko by name or symbol, or add by CoinGecko ID, and any coin you hold gets its ID, name and logo picked up automatically for live pricing.\n- Remove coins you don't track; coins still used by a holding are protected.\n- Custom coins are saved with your data and included in export/import.",
+  "release_note": "- Added portfolio value history graph with 1D / 1W / 1M / 1Y range selector.\n- Records portfolio value snapshots automatically on each price refresh (kept ~400 days).\n- Shows an estimated chart from market prices when recorded history is still building.",
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "id": "org.tbolt.coldvault",
   "version": "1.2.0",
