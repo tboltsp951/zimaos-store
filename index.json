@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-20T15:16:31Z",
+  "updated_at": "2026-12-07T20:34:41Z",
   "app_count": 9,
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "apps": [
@@ -43,8 +43,8 @@
       "thumbnail": "/apps/org.tbolt.coldvault/assets/thumbnail.svg",
       "compose_url": "/apps/org.tbolt.coldvault/docker-compose.yml",
       "meta_url": "/apps/org.tbolt.coldvault/meta.json",
-      "content_hash": "fe1cdab4",
-      "version": "1.1.0"
+      "content_hash": "0801066b",
+      "version": "1.2.0"
     },
     {
       "id": "org.tbolt.fieldlog",

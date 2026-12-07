@@ -2,7 +2,7 @@ name: cold-vault
 
 services:
   cold-vault:
-    image: ghcr.io/tboltsp951/zimaos-crypto-vault:latest@sha256:0b6d56f57b1dc1a7c8a3f34e27572d1b4bccdbca02c371ea146b0ec19b52d33f
+    image: ghcr.io/tboltsp951/zimaos-crypto-vault:latest@sha256:88139818a9020056a69576655d511094354c495a9ebf523bc09e4c73b0c0aa57
     pull_policy: always
     network_mode: bridge
     ports:
@@ -26,4 +26,4 @@ x-casaos:
     en_US: Cold Vault
   index: /
   port_map: "8193"
-  version: "1.1.0"
+  version: "1.2.0"
