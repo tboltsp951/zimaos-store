@@ -58,12 +58,12 @@ x-casaos:
   index: /
   port_map: "8193"
   version: "1.2.0"
-  update_at: "2026-10-06"
+  update_at: "2026-12-07"
   release_notes:
     en_US: |-
-      - New Tracked coins manager in Settings: search CoinGecko by name or symbol, or add by CoinGecko ID, and any coin you hold gets its ID, name and logo picked up automatically for live pricing.
-      - Remove coins you don't track; coins still used by a holding are protected.
-      - Custom coins are saved with your data and included in export/import.
+      - Added portfolio value history graph with 1D / 1W / 1M / 1Y range selector.
+      - Records portfolio value snapshots automatically on each price refresh (kept ~400 days).
+      - Shows an estimated chart from market prices when recorded history is still building.
   website: "https://github.com/tboltsp951/zimaos-crypto-vault"
   repo: "https://github.com/tboltsp951/zimaos-crypto-vault"
   support: "https://github.com/tboltsp951/zimaos-crypto-vault/issues"
