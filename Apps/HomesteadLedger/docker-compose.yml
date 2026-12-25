@@ -2,7 +2,7 @@ name: homestead-ledger
 
 services:
   homestead-ledger:
-    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.2.0
+    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.2.1
     pull_policy: always
     network_mode: bridge
     ports:
@@ -18,52 +18,12 @@ services:
       PORT: "8080"
       DATA_DIR: /data
     container_name: homestead-ledger
-    x-casaos:
-      ports:
-        - container: "8080"
-          description:
-            en_US: "Homestead Ledger web UI"
-      volumes:
-        - container: /data
-          description:
-            en_US: "Ledger data (finances, crops, harvests, inventory, task board)"
-    labels:
-      icon: "https://raw.githubusercontent.com/tboltsp951/zimaos-homestead-ledger/main/Apps/HomesteadLedger/icon.svg"
-
 x-casaos:
   id: org.tbolt.homesteadledger
-  architectures:
-    - amd64
-    - arm64
   main: homestead-ledger
-  author: tbolt
-  category: Productivity
-  description:
-    en_US: A lean, local-first homestead ledger. Track income and expenses with itemized line items, crops, harvests, preserves and produce inventory, supplies, task boards, and your yearly garden journal — all in one place. Data lives on your NAS.
-  developer: tbolt
-  icon: "icon.svg"
-  screenshot_link:
-    - "screenshot.svg"
-  tagline:
-    en_US: Your homestead ledger, self-hosted
-  thumbnail: "thumbnail.svg"
-  tips:
-    before_install:
-      en_US: |
-        ## Homestead Ledger
-
-        Data (finances, crops, harvests, inventory, tasks, journal) is stored on your ZimaOS disk at `/DATA/AppData/homestead-ledger/`, so it survives container rebuilds and is shared across every browser on your network.
+  icon: https://tboltsp951.github.io/zimaos-store/apps/org.tbolt.homesteadledger/assets/icon.svg
   title:
     en_US: Homestead Ledger
   index: /
   port_map: "8190"
   version: "1.2.1"
-  update_at: "2026-12-25"
-  release_notes:
-    en_US: |-
-      - Today home page now shows simple all-time income, expenses, and net totals plus summed totals per category (e.g. all Eggs or Savings entries), instead of an itemized list. Click a category to see its entries in the Ledger.
-      - Itemized income & expenses: add line items (item, qty, unit price) to any finance entry; the entry total updates automatically.
-      - Income/expense breakdown with itemized lists and subtotals on the Ledger page (This month / This year / All time).
-  website: "https://github.com/tboltsp951/zimaos-homestead-ledger"
-  repo: "https://github.com/tboltsp951/zimaos-homestead-ledger"
-  support: "https://github.com/tboltsp951/zimaos-homestead-ledger/issues"
