@@ -2,7 +2,7 @@ name: homestead-ledger
 
 services:
   homestead-ledger:
-    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.2.0
+    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.2.1
     pull_policy: always
     network_mode: bridge
     ports:

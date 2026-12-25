@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T20:01:46Z",
+  "updated_at": "2026-12-25T21:43:18Z",
   "app_count": 9,
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "apps": [
@@ -112,22 +112,17 @@
     {
       "id": "org.tbolt.homesteadledger",
       "title": "Homestead Ledger",
-      "tagline": "Your homestead ledger, self-hosted",
-      "category": "Productivity",
-      "categories": [
-        "productivity"
-      ],
-      "author": "tbolt",
-      "developer": "tbolt",
-      "architectures": [
-        "amd64",
-        "arm64"
-      ],
+      "tagline": "",
+      "category": "",
+      "categories": [],
+      "author": "",
+      "developer": "",
+      "architectures": [],
       "icon": "/apps/org.tbolt.homesteadledger/assets/icon.svg",
-      "thumbnail": "/apps/org.tbolt.homesteadledger/assets/thumbnail.svg",
+      "thumbnail": "",
       "compose_url": "/apps/org.tbolt.homesteadledger/docker-compose.yml",
       "meta_url": "/apps/org.tbolt.homesteadledger/meta.json",
-      "content_hash": "9435cae7",
+      "content_hash": "bceaf502",
       "version": "1.2.1"
     },
     {
