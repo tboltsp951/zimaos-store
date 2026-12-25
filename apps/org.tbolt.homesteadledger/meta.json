@@ -5,7 +5,7 @@
   ],
   "author": "tbolt",
   "category": "Productivity",
-  "description": "A lean, local-first homestead ledger. Track crops, harvests, preserves and produce inventory, supplies, task boards, and your yearly garden journal — all in one place. Data lives on your NAS.",
+  "description": "A lean, local-first homestead ledger. Track income and expenses with itemized line items, crops, harvests, preserves and produce inventory, supplies, task boards, and your yearly garden journal — all in one place. Data lives on your NAS.",
   "developer": "tbolt",
   "screenshot_link": [
     "/apps/org.tbolt.homesteadledger/assets/screenshot.svg"
@@ -13,23 +13,23 @@
   "tagline": "Your homestead ledger, self-hosted",
   "thumbnail": "/apps/org.tbolt.homesteadledger/assets/thumbnail.svg",
   "tips": {
-    "before_install": "## Homestead Ledger\n\nData (crops, harvests, inventory, tasks, journal) is stored on your ZimaOS disk at `/DATA/AppData/homestead-ledger/`, so it survives container rebuilds and is shared across every browser on your network.\n"
+    "before_install": "## Homestead Ledger\n\nData (finances, crops, harvests, inventory, tasks, journal) is stored on your ZimaOS disk at `/DATA/AppData/homestead-ledger/`, so it survives container rebuilds and is shared across every browser on your network.\n"
   },
-  "update_at": "2026-08-05",
+  "update_at": "2026-12-25",
   "website": "https://github.com/tboltsp951/zimaos-homestead-ledger",
   "repo": "https://github.com/tboltsp951/zimaos-homestead-ledger",
   "support": "https://github.com/tboltsp951/zimaos-homestead-ledger/issues",
   "title": "Homestead Ledger",
-  "release_note": "- Initial release: self-hosted homestead ledger with on-NAS storage.",
+  "release_note": "- Itemized income & expenses: add line items (item, qty, unit price) to any finance entry; the entry total updates automatically.\n- New income/expense breakdown with itemized lists and subtotals on the Ledger page (This month / This year / All time) and a compact This month panel on Today.",
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "id": "org.tbolt.homesteadledger",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 48401886,
-    "arm64": 49061428
+    "amd64": 48405858,
+    "arm64": 49065400
   }
 }

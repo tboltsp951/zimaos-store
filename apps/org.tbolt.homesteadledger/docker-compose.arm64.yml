@@ -2,7 +2,7 @@ name: homestead-ledger
 
 services:
   homestead-ledger:
-    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:latest@sha256:b5771e9262dc1b437511f367b262a9ee8b0343c0baf4fcdfcd8d021706fda2e1
+    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.1.0@sha256:03a018345bf867bfca19d2f373242a3b2f3fee876238ccc2349a6aa930f03f5e
     pull_policy: always
     network_mode: bridge
     ports:
@@ -26,4 +26,4 @@ x-casaos:
     en_US: Homestead Ledger
   index: /
   port_map: "8190"
-  version: "1.0.0"
+  version: "1.1.0"
