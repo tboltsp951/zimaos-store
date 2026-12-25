@@ -26,4 +26,4 @@ x-casaos:
     en_US: Homestead Ledger
   index: /
   port_map: "8190"
-  version: "1.2.0"
+  version: "1.2.1"

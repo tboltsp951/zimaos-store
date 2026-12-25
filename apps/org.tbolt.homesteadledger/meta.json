@@ -23,13 +23,13 @@
   "release_note": "- Today home page now shows simple all-time income, expenses, and net totals plus summed totals per category (e.g. all Eggs or Savings entries), instead of an itemized list. Click a category to see its entries in the Ledger.\n- Itemized income & expenses: add line items (item, qty, unit price) to any finance entry; the entry total updates automatically.\n- Income/expense breakdown with itemized lists and subtotals on the Ledger page (This month / This year / All time).",
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "id": "org.tbolt.homesteadledger",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 0,
-    "arm64": 0
+    "amd64": 48406574,
+    "arm64": 49066116
   }
 }
