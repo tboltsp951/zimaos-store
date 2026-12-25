@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T19:30:20Z",
+  "updated_at": "2026-12-25T19:46:01Z",
   "app_count": 9,
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "apps": [
@@ -127,8 +127,8 @@
       "thumbnail": "/apps/org.tbolt.homesteadledger/assets/thumbnail.svg",
       "compose_url": "/apps/org.tbolt.homesteadledger/docker-compose.yml",
       "meta_url": "/apps/org.tbolt.homesteadledger/meta.json",
-      "content_hash": "c5c6bb4b",
-      "version": "1.1.0"
+      "content_hash": "71487fcf",
+      "version": "1.2.0"
     },
     {
       "id": "org.tbolt.recipebox",
