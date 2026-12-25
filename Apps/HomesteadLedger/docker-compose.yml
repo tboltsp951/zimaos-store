@@ -2,7 +2,7 @@ name: homestead-ledger
 
 services:
   homestead-ledger:
-    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.1.0
+    image: ghcr.io/tboltsp951/zimaos-homestead-ledger:1.2.0
     pull_policy: always
     network_mode: bridge
     ports:
@@ -57,12 +57,13 @@ x-casaos:
     en_US: Homestead Ledger
   index: /
   port_map: "8190"
-  version: "1.1.0"
+  version: "1.2.0"
   update_at: "2026-12-25"
   release_notes:
     en_US: |-
+      - Today home page now shows simple all-time income, expenses, and net totals plus summed totals per category (e.g. all Eggs or Savings entries), instead of an itemized list. Click a category to see its entries in the Ledger.
       - Itemized income & expenses: add line items (item, qty, unit price) to any finance entry; the entry total updates automatically.
-      - New income/expense breakdown with itemized lists and subtotals on the Ledger page (This month / This year / All time) and a compact This month panel on Today.
+      - Income/expense breakdown with itemized lists and subtotals on the Ledger page (This month / This year / All time).
   website: "https://github.com/tboltsp951/zimaos-homestead-ledger"
   repo: "https://github.com/tboltsp951/zimaos-homestead-ledger"
   support: "https://github.com/tboltsp951/zimaos-homestead-ledger/issues"
