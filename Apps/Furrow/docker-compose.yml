@@ -57,13 +57,13 @@ x-casaos:
     en_US: Furrow
   index: /
   port_map: "8191"
-  version: "1.1.0"
-  update_at: "2026-09-27"
+  version: "1.2.0"
+  update_at: "2026-12-26"
   release_notes:
     en_US: |-
-      - Revamped plant library: grouped, searchable list with detail cards.
-      - Add, edit, and delete your own plants; richer grow metadata (spacing, start indoors, sow-after-frost, tender).
-      - Tighter My Garden integration with per-plant add/remove.
+      - Copy details from an existing plant when adding a new variety ("Copy as new variety" / "Copy from"), so spacing, frost timing, and grow notes carry over.
+      - Plants added to My Garden now repeat every year until you delete them: one garden roster with a year selector, year-specific frost date adjustments, and year-scoped completed tasks.
+      - Calendar and Tasks views show current and upcoming years from the same recurring plant list.
   website: "https://github.com/tboltsp951/zimaos-furrow"
   repo: "https://github.com/tboltsp951/zimaos-furrow"
   support: "https://github.com/tboltsp951/zimaos-furrow/issues"
