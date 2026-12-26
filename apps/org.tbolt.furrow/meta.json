@@ -15,21 +15,21 @@
   "tips": {
     "before_install": "## Furrow\n\nData (beds, plant library, My Garden, frost dates, tasks, harvest log) is stored on your ZimaOS disk at `/DATA/AppData/furrow/`, so it survives container rebuilds and is shared across every browser on your network.\n"
   },
-  "update_at": "2026-09-27",
+  "update_at": "2026-12-26",
   "website": "https://github.com/tboltsp951/zimaos-furrow",
   "repo": "https://github.com/tboltsp951/zimaos-furrow",
   "support": "https://github.com/tboltsp951/zimaos-furrow/issues",
   "title": "Furrow",
-  "release_note": "- Revamped plant library: grouped, searchable list with detail cards.\n- Add, edit, and delete your own plants; richer grow metadata (spacing, start indoors, sow-after-frost, tender).\n- Tighter My Garden integration with per-plant add/remove.",
+  "release_note": "- Copy details from an existing plant when adding a new variety (\"Copy as new variety\" / \"Copy from\"), so spacing, frost timing, and grow notes carry over.\n- Plants added to My Garden now repeat every year until you delete them: one garden roster with a year selector, year-specific frost date adjustments, and year-scoped completed tasks.\n- Calendar and Tasks views show current and upcoming years from the same recurring plant list.",
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "id": "org.tbolt.furrow",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 48400712,
-    "arm64": 49060254
+    "amd64": 48402518,
+    "arm64": 49062061
   }
 }

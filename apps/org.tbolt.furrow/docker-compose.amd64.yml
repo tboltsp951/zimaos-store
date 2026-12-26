@@ -2,7 +2,7 @@ name: furrow
 
 services:
   furrow:
-    image: ghcr.io/tboltsp951/zimaos-furrow:latest@sha256:94c7ef8d4c1400959f3eb57b030edc3123c21a503f1e0babbaf58ad72ca8137d
+    image: ghcr.io/tboltsp951/zimaos-furrow:latest@sha256:cfe0da75035a954ab1166e3466eedd6fd62c2076158b45edac4c5a2b6ed3d5a5
     pull_policy: always
     network_mode: bridge
     ports:
@@ -26,4 +26,4 @@ x-casaos:
     en_US: Furrow
   index: /
   port_map: "8191"
-  version: "1.1.0"
+  version: "1.2.0"

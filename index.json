@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T10:59:05Z",
+  "updated_at": "2026-12-26T12:21:42Z",
   "app_count": 9,
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "apps": [
@@ -85,8 +85,8 @@
       "thumbnail": "/apps/org.tbolt.furrow/assets/thumbnail.svg",
       "compose_url": "/apps/org.tbolt.furrow/docker-compose.yml",
       "meta_url": "/apps/org.tbolt.furrow/meta.json",
-      "content_hash": "5b32167c",
-      "version": "1.1.0"
+      "content_hash": "9526e150",
+      "version": "1.2.0"
     },
     {
       "id": "org.tbolt.garagelog",
