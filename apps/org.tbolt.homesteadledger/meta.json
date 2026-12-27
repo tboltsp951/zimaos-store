@@ -2,7 +2,7 @@
   "title": "Homestead Ledger",
   "base_url": "https://tboltsp951.github.io/zimaos-store",
   "id": "org.tbolt.homesteadledger",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "categories": [],
   "min_memory": 0,
   "min_image_size": {}

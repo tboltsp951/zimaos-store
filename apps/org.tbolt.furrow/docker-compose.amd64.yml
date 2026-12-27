@@ -2,7 +2,7 @@ name: furrow
 
 services:
   furrow:
-    image: ghcr.io/tboltsp951/zimaos-furrow:latest@sha256:cfe0da75035a954ab1166e3466eedd6fd62c2076158b45edac4c5a2b6ed3d5a5
+    image: ghcr.io/tboltsp951/zimaos-furrow:latest@sha256:ba854a9d05b88aca6bd1e049539079e7f27cdb68c96119759801641d6c2fbe33
     pull_policy: always
     network_mode: bridge
     ports:
